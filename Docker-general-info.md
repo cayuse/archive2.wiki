@@ -15,5 +15,5 @@ or use `docker ps --all` or `docker ps -a` to list all containers on your system
 `docker ps --help` shows the options.
 
 #### docker stop
-`docker stop *<first unique chars of CONTAINER ID>*`
+`docker stop <first unique chars of CONTAINER ID>`
 stops that docker.

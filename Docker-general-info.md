@@ -13,3 +13,6 @@ In Docker Desktop → Settings → Resources → WSL Integration, toggle Ubuntu 
 Find which Docker containers are up and running with `docker ps`
 or use `docker ps --all` or `docker ps -a` to list all containers on your system.
 `docker ps --help` shows the options.
+
+#### `docker stop <first unique chars of CONTAINER ID>`
+stops that docker.

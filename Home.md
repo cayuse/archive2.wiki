@@ -13,7 +13,7 @@ Archive2 has these main components:
 
 ### Ruby
 ### Rails
-### [Docker](Docker_general_info)
+### [Docker](Docker general info)
 ### Redis
 ### Postgresql
 
